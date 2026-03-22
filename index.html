@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Battle Squad X</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Gaming Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Animated Smoke Background -->
+<div class="smoke"></div>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">BATTLE SQUAD X</div>
+    <ul>
+        <li><a href="#squad">Squad</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#official">Official</a></li>
+        <li><a href="#join">Join</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+    <!-- Weapon Overlays -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/AKM_rifle_noBG.png/800px-AKM_rifle_noBG.png"
+         class="weapon left" alt="AKM">
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/M4A1_noBG.png/800px-M4A1_noBG.png"
+         class="weapon right" alt="M416">
+
+    <div class="hero-content">
+        <h1 class="main-title">BATTLE SQUAD X</h1>
+        <p>Elite Squad. Tactical Warfare. Ultimate Survival.</p>
+        <button onclick="deploy()">DEPLOY NOW</button>
+    </div>
+
+</section>
+
+<!-- SQUAD -->
+<section id="squad" class="section">
+    <h2>Elite Squad</h2>
+
+    <div class="card-container">
+
+        <div class="card leader" onclick="showRole('IG Assaulter - Squad Leader 🔥')">
+            <h3>IG Assaulter</h3>
+            <span>Squad Leader</span>
+        </div>
+
+        <div class="card" onclick="showRole('Itachi agnstAll - Sniper Specialist 🎯')">
+            <h3>Itachi agnstAll</h3>
+            <span>Sniper Specialist</span>
+        </div>
+
+        <div class="card" onclick="showRole('Alex agnstall - Close Combat Expert 💣')">
+            <h3>Alex agnstall</h3>
+            <span>Close Combat Expert</span>
+        </div>
+
+        <div class="card" onclick="showRole('Aquanox - Tactical Support 🛡')">
+            <h3>Aquanox</h3>
+            <span>Tactical Support</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section dark">
+    <h2>About The Game</h2>
+    <p>
+        Battle Squad X is a high‑intensity squad-based survival arena.
+        Drop into the battlefield, secure elite weapons,
+        eliminate enemies, and dominate using strategy and coordination.
+        Only the strongest squad survives.
+    </p>
+</section>
+
+<!-- OFFICIAL BGMI -->
+<section id="official" class="section official">
+
+    <div class="official-box">
+        <h2 class="official-title">
+            BATTLEGROUNDS MOBILE INDIA
+        </h2>
+
+        <p>
+            Visit the official Battlegrounds Mobile India website
+            for updates, tournaments, esports news and announcements.
+        </p>
+
+        <a href="https://www.battlegroundsmobileindia.com/"
+           target="_blank"
+           class="official-btn">
+           VISIT OFFICIAL WEBSITE
+        </a>
+    </div>
+
+</section>
+
+<!-- JOIN -->
+<section id="join" class="section join">
+    <h2>Ready For Deployment?</h2>
+    <button onclick="deploy()">JOIN THE BATTLE</button>
+</section>
+
+<footer>
+    © 2026 Battle Squad X | Premium Concept by Pritam
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Orbitron', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0a0a0a;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ===== Smoke Animated Background ===== */
+.smoke{
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:radial-gradient(circle, rgba(255,140,0,0.08) 0%, transparent 60%);
+    animation:moveSmoke 20s linear infinite;
+    z-index:-1;
+}
+
+@keyframes moveSmoke{
+    0%{ transform:translate(-25%, -25%); }
+    50%{ transform:translate(-20%, -30%); }
+    100%{ transform:translate(-25%, -25%); }
+}
+
+/* ===== NAV ===== */
+nav{
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    font-weight:900;
+    color:#ffae00;
+    text-shadow:0 0 15px #ff6a00;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffae00;
+}
+
+/* ===== HERO ===== */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+    background:linear-gradient(to bottom,#000000cc,#000000ee),
+    url('https://images.unsplash.com/photo-1627856014754-2907e2359f75?q=80&w=2070&auto=format&fit=crop')
+    center/cover no-repeat;
+}
+
+.main-title{
+    font-size:70px;
+    color:#ffae00;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{ text-shadow:0 0 10px #ff6a00; }
+    to{ text-shadow:0 0 30px #ffae00; }
+}
+
+.hero p{
+    margin:25px 0;
+    color:#ccc;
+}
+
+.hero button{
+    padding:15px 45px;
+    border:none;
+    background:#ff6a00;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    box-shadow:0 0 25px #ff6a00;
+    transform:scale(1.1);
+}
+
+/* ===== Weapon Overlay ===== */
+.weapon{
+    position:absolute;
+    width:300px;
+    opacity:0.15;
+    pointer-events:none;
+}
+
+.weapon.left{
+    left:5%;
+    bottom:10%;
+    transform:rotate(-20deg);
+}
+
+.weapon.right{
+    right:5%;
+    bottom:10%;
+    transform:rotate(20deg);
+}
+
+/* ===== Sections ===== */
+.section{
+    padding:120px 10%;
+    text-align:center;
+}
+
+.section h2{
+    color:#ffae00;
+    margin-bottom:60px;
+}
+
+/* ===== Squad Cards ===== */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#111;
+    padding:40px 20px;
+    border:2px solid #ff6a00;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-15px) scale(1.05);
+    box-shadow:0 0 30px #ff6a00;
+}
+
+.card span{
+    display:block;
+    margin-top:10px;
+    color:#ffae00;
+}
+
+/* Leader Highlight */
+.leader{
+    border:2px solid gold;
+    box-shadow:0 0 25px gold;
+}
+
+.leader span{
+    color:gold;
+}
+
+/* Dark Section */
+.dark{
+    background:#050505;
+}
+
+.join button{
+    padding:15px 50px;
+    background:#ff6a00;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.join button:hover{
+    box-shadow:0 0 30px #ff6a00;
+    transform:scale(1.1);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+    color:gray;
+}
+/* ===== Official Link Section ===== */
+.official{
+    background:#0b0b0b;
+    padding:120px 10%;
+}
+
+.official h2{
+    color:#ffae00;
+    margin-bottom:20px;
+}
+
+.official p{
+    max-width:700px;
+    margin:0 auto 30px;
+    color:#ccc;
+}
+
+.official-btn{
+    display:inline-block;
+    padding:15px 40px;
+    background:#ff6a00;
+    color:black;
+    font-weight:bold;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.official-btn:hover{
+    box-shadow:0 0 30px #ff6a00;
+    transform:scale(1.1);
+}
